@@ -7,6 +7,11 @@ public class InputHelper {
 
     private static final Scanner scanner = new Scanner(System.in);
 
+    /**
+     * Reads a non-empty string from the user.
+     * Keeps prompting until input is provided.
+     * Handles NumberFormatException in numeric methods via try-catch.
+     */
     public static String readString(String prompt) {
         System.out.print(prompt);
         String input = scanner.nextLine().trim();
