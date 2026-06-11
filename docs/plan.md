@@ -182,3 +182,21 @@ Over-reliance on AI, shallow Git history, incomplete features, compilation error
 ## 12. Final Reflection Placeholder
 
 *(To be filled after implementation is complete.)*
+## 12. Final Reflection
+
+After implementing the project, the following was achieved:
+- All 7 required model classes completed with proper OOP design
+- All 5 functional requirements implemented (lookup, team overview, hero details, match history, leaderboard)
+- Authentication system with Admin/Player roles
+- Data management for Admin users
+- File persistence (save/load from text files)
+- 14 test cases documented with pass results
+- AI usage documented with 6 prompts across 4 agent roles
+- Git history with meaningful commits and proper prefixes
+
+The project was completed iteratively: plan -> design -> implement -> test -> document.
+
+Risks mitigated:
+- Over-reliance on AI: All AI code was reviewed before acceptance
+- Git history depth: Multiple focused commits with clear prefixes
+- Compilation errors: Fixed iteratively after each phase

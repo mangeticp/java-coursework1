@@ -1,0 +1,8 @@
+﻿* 301108d (HEAD -> master) [Docs] add AI evidence files: prompts.md, agent-log.md, reflection.md
+* 46feb24 [Docs] add design document, test cases, and README
+* 6cbf0d1 [AI-Implementation] implement all service classes, utilities, and Main application with full menu system
+* 2f10c8b [AI-Architect] add all enums, interfaces, and model classes (Person, Player, Admin, Hero, Equipment, Team, MatchRecord)
+* 82a0059 [Human] create project structure and plan.md
+* 0ce51b7 Add abstract Person superclass for system users
+* ddce16b (origin/master) 新增readme
+* 7d524ff Initial commit
