@@ -79,6 +79,11 @@ public class Player extends Person {
                 getName(), level, winRate, matchesPlayed, ownedHeroes.size(), teamId);
     }
 
+    @Override
+    public String toString() {
+        return getName() + " (Lv." + level + ") WinRate:" + String.format("%.1f%%", winRate);
+    }
+
     public String toDataString() {
         StringBuilder sb = new StringBuilder();
         sb.append(getId()).append(",").append(getName()).append(",").append(getEmail()).append(",")

@@ -28,6 +28,11 @@ public class Admin extends Person {
         return String.format("Admin %s (Level: %s) | %s", getName(), adminLevel, getEmail());
     }
 
+    @Override
+    public String toString() {
+        return "Admin " + getName() + " (Level: " + adminLevel + ")";
+    }
+
     public String toDataString() {
         return String.join(",", getId(), getName(), getEmail(), adminLevel);
     }
