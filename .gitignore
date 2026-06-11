@@ -44,3 +44,7 @@ Desktop.ini
 
 # Logs
 *.log
+
+# Build.build/
+# Runtime data
+data/
