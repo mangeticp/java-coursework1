@@ -1,4 +1,8 @@
-﻿* 301108d (HEAD -> master) [Docs] add AI evidence files: prompts.md, agent-log.md, reflection.md
+﻿* e74dc38 (HEAD -> master) [AI-Refactor] add toString() overrides to Admin and Player for consistent display
+* 83fc3aa [AI-Review] review InputHelper exception handling and add documentation comments
+* 72f9f25 [Test] add test verification summary with all 14 test results
+* b66d510 [Human] finalize plan.md with final reflection and update git-history.txt
+* 301108d [Docs] add AI evidence files: prompts.md, agent-log.md, reflection.md
 * 46feb24 [Docs] add design document, test cases, and README
 * 6cbf0d1 [AI-Implementation] implement all service classes, utilities, and Main application with full menu system
 * 2f10c8b [AI-Architect] add all enums, interfaces, and model classes (Person, Player, Admin, Hero, Equipment, Team, MatchRecord)
